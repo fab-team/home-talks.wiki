@@ -6,4 +6,5 @@ unicorn起動する時の動作を要確認。
 仮想マシンだとローカルの「unicorn.sock」が対応しないみたい。  
 マシンの設定箇所で「unicorn.sock」を作成できるようにして対処。  
 
-/tmp/unicorn.sock
+**config/unicorn.rb**  
+`listen "/tmp/unicorn.sock", :backlog => 64`
